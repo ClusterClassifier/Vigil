@@ -1,0 +1,8 @@
+# Raspberry Pi 4B Controller Dependencies (Python 3)
+RPi.GPIO
+luma.oled
+spidev
+
+# Note:
+# - Controller LoRa driver: install pySX127x (provides `SX127x.LoRa` and `SX127x.board_config`)
+# - Field Node (Raspberry Pi Pico, MicroPython): copy `ulora.py` onto the Pico alongside `node/main.py`
