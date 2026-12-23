@@ -37,9 +37,9 @@ vigil/
 ├── node/
 │   └── main.py                 # Raspberry Pi Pico MicroPython firmware (duty cycle, power gate, fusion)
 ├── docs/
-│   ├── METHODOLOGY.md          # System architecture, pinout, power gating & classification logic
-│   ├── RESULTS.md              # Hardware validation, OLED states, shell logs & CSV audit records
-│   └── FUTURE_WORK.md          # TinyML edge models, LoRa mesh, adaptive sleep, AES-256 & FHSS
+│   ├── methodology.md          # System architecture, pinout, power gating & classification logic
+│   ├── results.md              # Hardware validation, OLED states, shell logs & CSV audit records
+│   └── future_work.md          # TinyML edge models, LoRa mesh, adaptive sleep, AES-256 & FHSS
 └── assets/                     # Extracted architecture flowcharts, hardware photos & test captures
 ```
 
@@ -81,3 +81,6 @@ vigil/
 - **[Methodology & Architecture](docs/METHODOLOGY.md)** — Hardware pinout, low-side transistor power gating, LoRa duty-cycling, sensor fusion decision tree, and design trade-offs.
 - **[Results & Validation](docs/RESULTS.md)** — Prototype builds, field test states, controller shell logs, and CSV forensic audit records.
 - **[Future Work](docs/FUTURE_WORK.md)** — Roadmap for TinyML seismic classification, multi-hop LoRa mesh networking, adaptive sleep, AES-256/FHSS security, and 8×8 thermal imaging.
+
+## Author
+Manu Sharma
