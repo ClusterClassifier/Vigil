@@ -8,6 +8,10 @@ Vigil is an off-grid perimeter intrusion detection and classification system bui
 
 ![End-to-End System Workflow](assets/workflow_system.png)
 
+![Node Design](assets/vigil-node.png)
+
+![Controller Design](assets/vigil-controller.png)
+
 ## Key Engineering Highlights
 
 - **Duty-Cycled LoRa Polling (>75% Power Reduction):** While disarmed, the field node keeps its SX1278 LoRa radio in deep sleep for `1.8 s` and wakes for a `200 ms` receive window to listen for gateway commands (`NODE_ON`), maintaining an ultra-low RF footprint.
