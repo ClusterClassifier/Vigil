@@ -2,7 +2,7 @@
 
 **Autonomous, Solar-Powered Multi-Modal LoRa Perimeter Surveillance Node**
 
-`Domains: Embedded Networking · IoT · Autonomous Sensing & Robotics`
+`Embedded Networking · IoT · Autonomous Sensing & Robotics`
 
 Vigil is an off-grid perimeter intrusion detection and classification system built around a dual-node architecture: a solar-assisted **Raspberry Pi Pico** field node running MicroPython and a **Raspberry Pi 4B** command gateway running Python 3. It combines hardware low-side power gating, duty-cycled 435 MHz LoRa communication, and multi-modal edge sensor fusion (PIR + Doppler microwave radar + amplified seismic piezoelectric sensing) to classify threats locally while cutting idle power consumption by over 75%.
 
